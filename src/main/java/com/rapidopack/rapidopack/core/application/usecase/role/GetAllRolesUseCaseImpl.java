@@ -1,4 +1,4 @@
-package com.rapidopack.rapidopack.core.application.usecase;
+package com.rapidopack.rapidopack.core.application.usecase.role;
 
 import com.rapidopack.rapidopack.core.application.ports.in.role.GetAllRolesUseCase;
 import com.rapidopack.rapidopack.core.application.ports.out.RoleRepositoryPort;

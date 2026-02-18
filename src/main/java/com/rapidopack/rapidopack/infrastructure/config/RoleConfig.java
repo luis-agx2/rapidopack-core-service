@@ -5,11 +5,11 @@ import com.rapidopack.rapidopack.core.application.ports.in.role.GetAllRolesUseCa
 import com.rapidopack.rapidopack.core.application.ports.in.role.GetRoleByIdUseCase;
 import com.rapidopack.rapidopack.core.application.ports.in.role.UpdateRoleUseCase;
 import com.rapidopack.rapidopack.core.application.ports.out.RoleRepositoryPort;
-import com.rapidopack.rapidopack.core.application.usecase.CreateRoleUseCaseImpl;
-import com.rapidopack.rapidopack.core.application.usecase.UpdateRoleUseCaseImpl;
-import com.rapidopack.rapidopack.core.application.usecase.GetAllRolesUseCaseImpl;
-import com.rapidopack.rapidopack.core.application.usecase.GetRoleByIdUseCaseImpl;
-import com.rapidopack.rapidopack.core.application.usecase.DeleteRoleUseCaseImpl;
+import com.rapidopack.rapidopack.core.application.usecase.role.CreateRoleUseCaseImpl;
+import com.rapidopack.rapidopack.core.application.usecase.role.UpdateRoleUseCaseImpl;
+import com.rapidopack.rapidopack.core.application.usecase.role.GetAllRolesUseCaseImpl;
+import com.rapidopack.rapidopack.core.application.usecase.role.GetRoleByIdUseCaseImpl;
+import com.rapidopack.rapidopack.core.application.usecase.role.DeleteRoleUseCaseImpl;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
